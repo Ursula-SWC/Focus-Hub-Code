@@ -1,0 +1,1 @@
+CREATE INDEX `entries_status_kind_idx` ON `entries` (`status`,`kind`);
